@@ -8,7 +8,7 @@ python3.4 is /usr/local/bin/python3.4
 2. Создаем виртуальное окружение
 Пусть виртуальное окружение будет в папке /Users/ivan/Desktop/virt_envs/05
 
-im:~ ivan$ virtualenv -p /usr/local/bin/python3.4 /Users/ivan/Desktop/virt_envs/05
+`im:~ ivan$ virtualenv -p /usr/local/bin/python3.4 /Users/ivan/Desktop/virt_envs/05`
 
 Вывод:
 ```
