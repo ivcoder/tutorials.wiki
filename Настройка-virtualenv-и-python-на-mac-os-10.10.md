@@ -35,10 +35,11 @@ Installing setuptools, pip...done.
 Проверка:
 
 `python
+
 \>\>\> import django
 
-\>>> print(django.get_version())
+\>\>\> print(django.get_version())
 
 1.7.11
 
-\>>> `
+\>\>\> `
