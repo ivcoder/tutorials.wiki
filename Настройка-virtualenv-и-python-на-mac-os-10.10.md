@@ -40,12 +40,8 @@ Installing setuptools, pip...done.
 
 ```
 python
-
 >>> import django
-
 >>> print(django.get_version())
-
 1.7.11
-
 >>>
 ```
