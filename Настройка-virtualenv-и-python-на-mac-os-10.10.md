@@ -1,9 +1,10 @@
 1. Узнаем где установлен нужный нам Питон (например, нам нужен 3.4), который будет дефолтным в виртуальной среде.
-
+```
 im:~ ivan$ type -a python
 python is /usr/bin/python
 im:~ ivan$ type -a python3.4
 python3.4 is /usr/local/bin/python3.4
+```
 
 2. Создаем виртуальное окружение
 Пусть виртуальное окружение будет в папке /Users/ivan/Desktop/virt_envs/05
