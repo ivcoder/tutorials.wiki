@@ -18,20 +18,24 @@ New python executable in /Users/ivan/Desktop/virt_envs/05/bin/python3.4
 Also creating executable in /Users/ivan/Desktop/virt_envs/05/bin/python
 Installing setuptools, pip...done.
 `
+
 3.
 Активизация виртуального окружения:
-im:~ ivan$ source /Users/ivan/Desktop/virt_envs/05/bin/activate
+
+
+`im:~ ivan$ source /Users/ivan/Desktop/virt_envs/05/bin/activate`
 
 
 
 4. Установка django (только для версии 1.7.хх и чистой виртуальной среды)
 см. https://docs.djangoproject.com/en/1.7/intro/install/
 
-pip install Django==1.7.11
+`pip install Django==1.7.11`
 
 Проверка:
-python
+
+`python
 >>> import django
 >>> print(django.get_version())
 1.7.11
->>> 
+>>> `
