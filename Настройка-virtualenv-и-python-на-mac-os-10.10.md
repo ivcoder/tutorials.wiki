@@ -40,3 +40,6 @@ python
 1.7.11
 >>>
 ```
+
+Подробнее про virtualenv:
+http://docs.python-guide.org/en/latest/dev/virtualenvs/
