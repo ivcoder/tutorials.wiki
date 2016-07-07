@@ -11,6 +11,7 @@ python3.4 is /usr/local/bin/python3.4
 im:~ ivan$ virtualenv -p /usr/local/bin/python3.4 /Users/ivan/Desktop/virt_envs/05
 
 Вывод:
+
 `Running virtualenv with interpreter /usr/local/bin/python3.4
 Using base prefix '/usr/local/Cellar/python3/3.4.2_1/Frameworks/Python.framework/Versions/3.4'
 New python executable in /Users/ivan/Desktop/virt_envs/05/bin/python3.4
