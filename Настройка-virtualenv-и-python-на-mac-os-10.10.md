@@ -41,7 +41,7 @@ Installing setuptools, pip...done.
 ```
 python
 
-\>\>\> import django
+>>\> import django
 
 \>\>\> print(django.get_version())
 
