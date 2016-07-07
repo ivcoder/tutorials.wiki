@@ -23,12 +23,10 @@ Installing setuptools, pip...done.
 3.
 Активизация виртуального окружения:
 
-
 `im:~ ivan$ source /Users/ivan/Desktop/virt_envs/05/bin/activate`
 
-
-
-4. Установка django (только для версии 1.7.хх и чистой виртуальной среды)
+4.
+Установка django (только для версии 1.7.хх и чистой виртуальной среды)
 см. https://docs.djangoproject.com/en/1.7/intro/install/
 
 `pip install Django==1.7.11`
