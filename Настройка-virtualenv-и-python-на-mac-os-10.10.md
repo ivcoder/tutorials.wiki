@@ -42,4 +42,4 @@ Installing setuptools, pip...done.
 
 1.7.11
 
-\>\>\> `
+\>\>\>`
