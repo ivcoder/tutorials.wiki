@@ -38,7 +38,8 @@ Installing setuptools, pip...done.
 
 Проверка:
 
-`python
+```
+python
 
 \>\>\> import django
 
@@ -46,4 +47,4 @@ Installing setuptools, pip...done.
 
 1.7.11
 
-\>\>\>`
+\>\>\>```
